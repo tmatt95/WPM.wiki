@@ -3,7 +3,7 @@
 ### Parts
 * Add part
 * Use part
-* Edit part information
+* Edit part
 * Add part note
 
 ### Part Types
